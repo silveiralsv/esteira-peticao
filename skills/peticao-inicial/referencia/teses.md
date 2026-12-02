@@ -27,7 +27,8 @@ O escritório representa o trabalhador. A empresa vai puxar tudo para o lado del
 - **Seção "Verificar".** "Verificar" numa seção de tese, sem fato concreto, deixa a tese fora, sem pergunta. Se a mesma seção também tem "Pedir", a tese entra.
 - **Aposentadoria.** Possibilidade de aposentadoria (garantia pré-aposentadoria) na entrevista é só informação para a audiência. Não vira tese nem pergunta.
 - **Copiar do banco.** O Redator copia a argumentação, as citações e a estrutura do pedido, com os parágrafos do exemplo: citação que o exemplo divide em dois parágrafos (ex.: os itens 2.2 e 2.2.1 da resolução do COFEN no acúmulo de função) fica em dois. Ele nunca copia números, datas, nomes, cidades, gênero ou fatos do exemplo.
-- **Tese com um exemplo só.** O Redator usa o exemplo, e o Validador escreve uma nota: "tese nova, confira o critério". Sem nota para as teses que o escritório já confirmou: responsabilidade subsidiária e feriados laborados.
+- **Contrato em curso (regra da advogada).** Com a pessoa ainda empregada, os fatos do contrato vão no presente, também nos textos fixos: "Labora nos feriados e não é concedida folga compensatória [...], tampouco a reclamada realiza o pagamento [...]" (feriados), "A autora mantém contato direto [...]. Porém, a reclamada não realiza o pagamento [...]" e "A reclamante desempenha suas funções [...]" (insalubridade). O resto do texto fixo não muda. A frase dos danos morais em DOS FATOS fica no passado: "Por fim, a autora sofreu danos morais na sede da reclamada, razão pela qual vem pleitear o pagamento da indenização respectiva."
+- **Tese com um exemplo só.** O Redator usa o exemplo, e o Validador escreve uma nota: "tese nova, confira o critério". Sem nota para as teses que o escritório já confirmou: responsabilidade subsidiária, feriados laborados e estabilidade acidentária (pedido fixo da advogada).
 - **Ordem.** Os fundamentos e os pedidos seguem a ordem da síntese. A síntese segue a ordem desta tabela, de cima para baixo, e termina sempre com "Justiça Gratuita" e "Honorários Advocatícios Sucumbenciais".
 
 ## Teses
@@ -37,7 +38,7 @@ Coluna "Cálculo": `P` = bloco do modelo de planilha; `A` = aba extra na planilh
 | Tese | Gatilho na entrevista | Fatos mínimos | Cálculo | Reflexos |
 |---|---|---|---|---|
 | Tutela de urgência | a entrevista pede expressamente a tutela, a estabilidade ou a readmissão, com dispensa recente | estabilidade + dispensa | sem valor | — |
-| Estabilidade acidentária / readmissão | a entrevista pede expressamente a estabilidade ou a readmissão. Afastamento, acidente ou doença sem esse pedido não criam esta tese nem pergunta (a doença ocupacional é outra tese, abaixo, e não precisa desse pedido) | datas do afastamento e da alta, dispensa dentro de 12 meses | A: 12 salários (exemplo único sem reflexos; nota ao advogado) | ver nota |
+| Estabilidade acidentária / readmissão | a entrevista pede expressamente a estabilidade ou a readmissão. Afastamento, acidente ou doença sem esse pedido não criam esta tese nem pergunta (a doença ocupacional é outra tese, abaixo, e não precisa desse pedido) | datas do afastamento e da alta, dispensa dentro de 12 meses | A: indenização substitutiva no pedido fixo da advogada (textos fixos abaixo; conta em `calculo.md`) | sim, as linhas do pedido fixo |
 | Estabilidade CIPA | membro eleito da CIPA | data da eleição, mandato, data da dispensa | A: salários até o fim da estabilidade (exemplo: 6 salários) | sim |
 | Reconhecimento de vínculo | trabalho sem registro | início, fim, função, salário, subordinação | A: rescisórias como dispensa sem justa causa | sim |
 | Nulidade da justa causa | motivo da dispensa = justa causa | motivo alegado e versão do cliente | P/A: rescisórias como dispensa sem justa causa | sim |
@@ -45,14 +46,14 @@ Coluna "Cálculo": `P` = bloco do modelo de planilha; `A` = aba extra na planilh
 | Verbas rescisórias | a entrevista diz expressamente que a rescisão não foi paga ou foi paga a menor | o que não foi pago (TRCT ou entrevista) | P | — |
 | Multa do art. 467 | a entrevista pede expressamente | verbas rescisórias incontroversas não pagas | P: 50% do total das rescisórias | não |
 | Multa do art. 477 | a entrevista pede expressamente | data do pagamento ou não pagamento | P: 1 remuneração | não |
-| Diferenças de FGTS | a entrevista diz expressamente que faltam depósitos | extrato do FGTS ou afirmação clara do cliente, com período. Sem nenhum depósito, o fundamento diz "gerando valor que deve ser apurado e recolhido", não "diferenças" (regra da advogada) | A: 8% × remuneração × meses + 40% | não |
+| Diferenças de FGTS | a entrevista diz expressamente que faltam depósitos | extrato do FGTS ou afirmação clara do cliente, com período. Sem nenhum depósito, o fundamento diz "gerando valor que deve ser apurado e recolhido", não "diferenças" (regra da advogada) | A: 8% × remuneração × meses + 40%. Pedido de uma linha só (regra da advogada): o texto do pedido termina com "resultando em:", o pontilhado e o valor em negrito, sem linhas de valor e sem TOTAL | não |
 | Responsabilidade subsidiária | seção "RESPONSABILIDADE SUBSIDIÁRIA" com um tomador indicado (com ou sem a palavra "Sim"), mesmo numa frase só | tomador. Não exige prova da falta de fiscalização nem o contrato ou convênio entre as reclamadas | sem valor (DECLARAR) | — |
 | Horas extras / invalidade do banco de horas / 12x36 | "HORAS EXTRAS" | minutos por dia ou plantão e frequência (quanto contar: `calculo.md`). Em DOS FATOS, uma frase sucinta: o tempo que excedia e a frequência, sempre com "e a reclamada não realizava o pagamento dos minutos excedentes como hora extra". O banco de horas não entra em DOS FATOS; ele fica nos fundamentos | P | todos, com DSR |
 | Intervalo intrajornada | seção "INTERVALO" com o pedido | minutos usufruídos | P: minutos suprimidos, natureza indenizatória | não |
 | Feriados laborados | seção "FERIADOS" com fato ou "Pedir" | nenhum além da jornada. Use os textos fixos abaixo (fundamento e pedido) | P: dobra (100%). Sem número na entrevista, use o padrão do modelo de cálculo (10 feriados por ano), sem nota | todos, com DSR |
 | Labor em dias de folga | trabalho na folga | frequência por mês | A: dobra (100%) | todos, com DSR |
 | Prorrogação do adicional noturno | seção "PRORROGAÇÃO DO ADICIONAL NOTURNO" com fato ou "Pedir", e jornada noturna | horário de saída depois das 05h. Em DOS FATOS, uma frase simples: "Nos plantões noturnos, não recebia o adicional noturno em sua integralidade." | P (horas: `calculo.md`) | todos, com DSR |
-| Acúmulo de função e sobrecarga | "ACÚMULO DE FUNÇÃO" | tarefa extra, frequência, desde quando | P: 10% do salário por mês | embutidos (×1,4398) |
+| Acúmulo de função e sobrecarga | "ACÚMULO DE FUNÇÃO" | tarefa extra, frequência, desde quando. No fundamento, a citação da resolução do COFEN vem logo depois do parágrafo do transporte de pacientes; as outras tarefas acumuladas (ex.: limpeza) vêm num parágrafo depois da citação (regra da advogada) | P: 10% do salário por mês | embutidos (×1,4398) |
 | Desvio de função | função diferente da contratada | função real, diferença salarial média. "Contratado como X, mas cumpria a função de Y" = desde a admissão até a promoção (ou até a saída) | A: diferença × meses. Sem diferença na entrevista: piso da função exercida − salário; sem piso da função na CCT, o salário base da categoria da função exercida (`calculo.md`). Regra da advogada: o pedido sai sempre calculado, nunca A APURAR, com as linhas do pedido do banco ("Diferenças salariais", uma linha por reflexo e `TOTAL DAS DIFERENÇAS SALARIAIS`) | todos, com DSR |
 | Equiparação salarial | colega com mesma função e salário maior | paradigma, diferença, período | P: diferença × meses | todos, com DSR |
 | Salário-substituição | substituiu um superior | cargo substituído, diferença, período | A: diferença × meses de substituição | todos, com DSR |
@@ -94,7 +95,7 @@ Coluna "Cálculo": `P` = bloco do modelo de planilha; `A` = aba extra na planilh
 
 ## Textos fixos
 
-**Feriados laborados.** Copie este texto inteiro, com o título em negrito e itálico, e ajuste só o gênero:
+**Feriados laborados.** Copie este texto inteiro, com o título em negrito e itálico, e ajuste só o gênero e, com o contrato em curso, o tempo do primeiro parágrafo ("Contrato em curso", acima):
 
 > DOBRA DOS FERIADOS LABORADOS SÚMULA 146 DO TST - ARTIGO 9º DA LEI 605/49
 >
@@ -140,7 +141,7 @@ Coluna "Cálculo": `P` = bloco do modelo de planilha; `A` = aba extra na planilh
 >
 > Provada a culpa da reclamada pela rescisão, requer sejam compelidas em emitir as guias SD e FGTS, havendo a recusa ou não cumprimento da obrigação de emissão das guias, requer seja expedido ALVARÁ JUDICIAL, com força de decisão, para saque do FGTS e levantamento do Seguro desemprego.
 
-A lista dos direitos violados sai dos pedidos da própria petição: um item para cada pedido de descumprimento do contrato. Não entram verbas rescisórias, multas dos arts. 467 e 477, PPP, responsabilidade subsidiária, levantamento do FGTS, justiça gratuita e honorários. Frases padrão (para outra tese, uma frase curta no mesmo estilo):
+A lista dos direitos violados sai dos pedidos da própria petição: um item para cada pedido de descumprimento do contrato. Não entram verbas rescisórias, multas dos arts. 467 e 477, PPP, responsabilidade subsidiária, levantamento do FGTS, diferenças do FGTS, PLR, justiça gratuita e honorários (a advogada tirou o FGTS e a PLR da lista). A mesma regra vale para a lista da rescisão indireta sem pedido de demissão ("A reclamada vem mitigando os direitos trabalhistas da reclamante, como:"). Frases padrão (para outra tese, uma frase curta no mesmo estilo):
 
 > - Hora Extra: A reclamada não efetuou o pagamento das horas extras;
 > - Feriados: laborava aos feriados sem a devida contraprestação.
@@ -177,7 +178,7 @@ A lista dos direitos violados sai dos pedidos da própria petição: um item par
 
 **Responsabilidade subsidiária.** Use o texto do exemplo do banco como está. Não cite o Tema 1118 do STF, o contrato entre as reclamadas nem outra jurisprudência.
 
-**Diferenças de insalubridade (fato e fundamento).** Regra da advogada: no grau máximo pelo contato com pacientes, DOS FATOS e o primeiro parágrafo do fundamento são estes textos, mesmo que a entrevista não cite doença infectocontagiosa. São texto do modelo: o Validador não tira como fato sem fonte. Ajuste só o gênero.
+**Diferenças de insalubridade (fato e fundamento).** Regra da advogada: no grau máximo pelo contato com pacientes, DOS FATOS e o primeiro parágrafo do fundamento são estes textos, mesmo que a entrevista não cite doença infectocontagiosa. São texto do modelo: o Validador não tira como fato sem fonte. Ajuste só o gênero e, com o contrato em curso, o tempo dos verbos ("Contrato em curso", acima).
 
 > [DOS FATOS] A autora mantinha contato direto com todos os tipos de pacientes no setor de <setor>. Porém, a reclamada não realizava o pagamento do adicional de insalubridade em grau correto, pagando-o em grau médio (<% pago>).
 >
@@ -219,6 +220,10 @@ A lista dos direitos violados sai dos pedidos da própria petição: um item par
 >
 > e) Caso seja reconhecida a incapacidade laboral da reclamante, requer a Vossa Excelência que seja a reclamada condenada ao pagamento da indenização de aposentadoria por invalidez parcial.
 
+**Danos morais (fundamento).** Regra da advogada: na seção "DA INDENIZAÇÃO POR DANOS MORAIS" sem doença ocupacional, logo depois dos fatos da entrevista vem este parágrafo, e então os parágrafos do modelo ("Convém anotar que o contrato de trabalho..."). Ajuste só o gênero.
+
+> Esta prática gera dano moral, que deve ser indenizado, e cujo montante deve buscar a educação da reclamada bem como coibir a repetição de práticas discriminatórias e violadoras da dignidade da pessoa humana.
+
 **Danos morais (pedido).** Regra da advogada: quando a petição pede só danos morais (sem doença ocupacional), o pedido é sempre este texto, com o inciso I e o valor de R$ 10.000,00. A linha do total é `<p class="total">`. Ajuste só o gênero.
 
 > **<letra>-** seja condenada a reclamada ao pagamento de indenização por danos morais, calculados de acordo com o § 1º - I - do artigo 223-G da CLT, sob pena de revelia e confissão:
@@ -233,3 +238,21 @@ A lista dos direitos violados sai dos pedidos da própria petição: um item par
 > - Que seja a reclamada condenada a juntar nos autos os prontuários médicos da reclamante em poder da reclamada;
 > - Restando evidenciada a dor e o sofrimento da reclamante, conforme disposto nos artigos 223-B; 223-C; 223-E e; 223-G da CLT e art. 5º, incisos V e X da CF/88, arts. 186 e 927 do CC/02, pleiteia a condenação da reclamada no pagamento de indenização por danos morais no montante de ........ **R$ 10.000,00;**
 > - Restando evidenciados os prejuízos físicos e emocionais, decorrentes da doença desenvolvida e impossibilidade de retomar suas atividades, requer a reclamante a condenação da reclamada no pagamento de indenização por danos materiais, totalizando o valor ........ **R$ 10.000,00;**
+
+**Estabilidade acidentária (título do fundamento).** Regra da advogada: a subseção é "DA ESTABILIDADE ACIDENTÁRIA. DA INDENIZAÇÃO SUBSTITUTIVA DO PERÍODO ESTABILITÁRIO - SALÁRIOS VINCENDOS". No fundamento, a lei vem como no exemplo do banco: não acrescente artigo que o exemplo não cita (ex.: art. 118 da Lei 8.213/91).
+
+**Estabilidade acidentária (pedido).** Regra da advogada: "o modelo do escritório para o cálculo desse pedido é assim". O pedido é sempre este texto, com estas linhas e nesta ordem, e o total. Os valores saem da conta de `calculo.md` ("Estabilidade acidentária"). Ajuste só o gênero.
+
+> **<letra>-** Requer seja reconhecida a estabilidade acidentária da reclamante, com a condenação da reclamada ao pagamento de indenização substitutiva correspondente a todo o período estabilitário, abrangendo **salários vincendos**, bem como reflexos em férias + 1/3, 13º salários, FGTS + 40%**:**
+>
+> Salários (<n> meses) ........ R$ <valor>;
+> Aviso prévio 30 dias ........ R$ <valor>;
+> 13º salário sobre o aviso prévio ........ R$ <valor>;
+> Férias salário sobre aviso prévio ........ R$ <valor>;
+> 1/3 constitucional sobre férias no aviso prévio ........ R$ <valor>;
+> 13º salário de <data> a <data> (<n>/12 avos) ........ R$ <valor>;
+> Férias Proporcionais <data> a <data> (<n>/12 avos) ........ R$ <valor>;
+> 1/3 constitucional sobre as férias proporcionais ........ R$ <valor>;
+> Estimativa do FGTS não depositado ........ R$ <valor>;
+> Multa de 40% do FGTS (todo período) ........ R$ <valor>;
+> **TOTAL ........ R$ <valor>;**

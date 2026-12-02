@@ -73,6 +73,17 @@ Use só nas teses que mudam a forma de saída (rescisão indireta, nulidade da j
 - **FGTS:** só peça "FGTS não depositado" com extrato ou afirmação clara do cliente. A multa de 40% incide sobre os depósitos do contrato inteiro.
 - **Rótulos:** o texto de cada linha (datas, avos, dias) tem de bater com o valor. Ex.: "13º salário de 01/01/2026 a 30/09/2026 (9/12 avos)".
 
+## Estabilidade acidentária
+
+As linhas são as do pedido fixo de `teses.md` ("Estabilidade acidentária (pedido)"), na aba `Cálculos extras`. O período é o da nota do Validador que a advogada aprovou ("você pensou certo"): os meses que faltam da estabilidade, não 12 salários fixos.
+
+- **Período:** da saída (com o contrato em curso, da data de referência) até o fim da estabilidade (12 meses depois da alta do benefício). `<n>` = meses do período; fração de 15 dias ou mais vale 1 mês.
+- **Salários:** salário × `<n>`.
+- **Aviso prévio 30 dias:** 1 salário. 13º, férias e 1/3 sobre o aviso como em "Verbas rescisórias" (30 dias).
+- **13º salário e férias proporcionais:** avos do período da estabilidade, com as datas dele no rótulo; salário / 12 × avos, e 1/3 das férias.
+- **Estimativa do FGTS não depositado:** 8% × salário × `<n>`. **Multa de 40%:** 40% dessa linha.
+- **TOTAL:** soma das linhas escritas.
+
 ## Multas
 
 - **Art. 467:** 50% do TOTAL das verbas rescisórias incontroversas.
