@@ -46,7 +46,7 @@ Estrutura, nesta ordem:
 10. **Blocos fixos:** Imposto de renda e recolhimentos previdenciários (texto fixo de `teses.md`); Atualização monetária; Justiça gratuita; Sucumbência — honorários advocatícios.
 11. **Levantamento do FGTS:** só se houver FGTS em algum pedido.
 12. **Dos pedidos:** letras A, B, C... sem pular nem repetir. Cada pedido com valor lista a verba principal e os reflexos (`calculo.md`), com os valores da planilha, e termina com `TOTAL ...`. Pedidos sem valor terminam com `DECLARAR`, `EXPEDIR`, `EMITIR`, `NOMEAR` ou `DEFERIR`. Depois os honorários e `SUBTOTAL em <data por extenso> R$<valor> (<valor por extenso>)`.
-13. **Pleiteia ainda:** bloco fixo, provas A a G, com o valor da causa no item G.
+13. **Pleiteia ainda:** `<h2>PLEITEIA AINDA A RECLAMANTE:</h2>` (seção numerada, como as outras) e o bloco fixo, provas A a G, com o valor da causa no item G.
 14. **Fecho e assinatura:** "Termos em que, Pede deferimento." e "São Paulo, data e assinatura certificadas." (`fecho`), depois o nome, a OAB e o CPF do advogado, um por linha (`assinatura`). Endereço, e-mail e telefones já estão no rodapé.
 
 Use a linha pontilhada dos exemplos nos itens de valor: `Horas extras ........ R$ 7.338,46;`.

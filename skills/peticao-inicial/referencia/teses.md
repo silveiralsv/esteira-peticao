@@ -79,7 +79,7 @@ Coluna "Cálculo": `P` = bloco do modelo de planilha; `A` = aba extra na planilh
 
   > **A-** Expedição de alvará/determinação de liberação de guias, ou ofício à Caixa Econômica Federal para liberação dos depósitos de FGTS realizados em decorrência da presente ação **............................................................................................................... EXPEDIR;**
 - **Guias SD e FGTS** (pedido "EMITIR"): rescisão indireta, nulidade da justa causa e vínculo.
-- **Reversão do pedido de demissão:** a síntese tem "Nulidade do Pedido de Demissão" logo antes de "Verbas Rescisórias". Nos fundamentos, "DA NULIDADE DO PEDIDO DE DEMISSÃO – CONVERSÃO EM RESCISÃO INDIRETA DO CONTRATO DE TRABALHO" vem antes de "DAS VERBAS RESCISÓRIAS". Nos pedidos, a nulidade e as verbas rescisórias são **um pedido só**, com um cálculo só (regra da advogada: não calcule as rescisórias duas vezes). Use os textos fixos abaixo.
+- **Reversão do pedido de demissão:** regra da advogada: sem tópico próprio de verbas rescisórias. A síntese tem "Nulidade do Pedido de Demissão", sem "Verbas Rescisórias", e os fundamentos não têm "DAS VERBAS RESCISÓRIAS". As verbas da dispensa sem justa causa são calculadas e entram no pedido da nulidade: **um pedido só**, com um cálculo só (não calcule as rescisórias duas vezes). O tópico de verbas rescisórias só entra quando a entrevista pede expressamente (linha "Verbas rescisórias" da tabela). Use os textos fixos abaixo.
 - **Ofícios à Receita Federal, INSS, DRT e Polícia Federal:** só com FGTS não depositado comprovado.
 - **Perícia médica e prontuários:** danos ligados a doença ocupacional.
 - **Síntese com doença ocupacional:** o item é "Indenização por Danos Morais e Materiais" e a seção dos fundamentos é "DA INDENIZAÇÃO POR DANO MORAL E MATERIAL", com os fatos do assédio (seção "DANO MORAL") e da doença juntos.
@@ -150,7 +150,7 @@ A lista dos direitos violados sai dos pedidos da própria petição: um item par
 > - Adicional de Insalubridade: A reclamada não realizou o pagamento do adicional de insalubridade em grau correto.
 > - Danos Morais: Sofreu danos morais na sede da reclamada.
 
-**Reversão do pedido de demissão (pedido).** Um pedido só, que junta a nulidade e as verbas rescisórias. Depois da abertura vêm as linhas do cálculo, nesta ordem, e o total. Antes do aviso, acrescente o saldo de salário só se a entrevista diz que não foi pago, e as férias vencidas + 1/3 só se há período aquisitivo completo não gozado. Ajuste só o gênero.
+**Reversão do pedido de demissão (pedido).** Um pedido só, que junta a nulidade e as verbas rescisórias. Depois da abertura vêm as linhas do cálculo, nesta ordem, e o total. Antes do aviso, acrescente o saldo de salário só se a entrevista diz que não foi pago. As férias vencidas + 1/3 entram só se há período aquisitivo completo não gozado, logo depois do 13º salário proporcional e antes das férias proporcionais (regra da advogada). Ajuste só o gênero.
 
 > **<letra>-** Requer seja declarada a nulidade do pedido de demissão e reconhecida a rescisão indireta do contrato de trabalho com base no art. 483, letra "d" da CLT, condenando-a no pagamento das verbas rescisórias, como se demitida sem justa causa fosse, com integração e reflexos nos consectários legais a seguir elencadas;
 >
@@ -159,6 +159,8 @@ A lista dos direitos violados sai dos pedidos da própria petição: um item par
 > Férias sobre o aviso prévio ........ R$ <valor>;
 > 1/3 constitucional sobre férias no aviso prévio ........ R$ <valor>;
 > 13º salário de <data> a <data> (<n>/12 avos) ........ R$ <valor>;
+> [se houver] Férias vencidas <data> a <data> ........ R$ <valor>;
+> [se houver] 1/3 constitucional sobre as férias vencidas ........ R$ <valor>;
 > Férias Proporcionais <data> a <data> (<n>/12 avos) ........ R$ <valor>;
 > 1/3 constitucional sobre as férias proporcionais ........ R$ <valor>;
 > Multa de 40% do FGTS ........ R$ <valor>;

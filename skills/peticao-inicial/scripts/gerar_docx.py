@@ -23,7 +23,7 @@ TAG_PAPEL = {"h1": "titulo", "h2": "secao", "h3": "subsecao", "li": "lista", "p"
 BLOCOS = set(TAG_PAPEL) | {"blockquote"}
 LINHA_VALOR = {"item", "total", "subtotal"}
 # Linhas em branco que a advogada deixa depois de cada papel (formatacao.md).
-EM_BRANCO_DEPOIS = {"enderecamento": 3, "em-face": 2, "subtotal": 1}
+EM_BRANCO_DEPOIS = {"enderecamento": 3, "em-face": 2, "local": 1, "subtotal": 1}
 TABS_SUBTOTAL = 5
 PONTILHADO = re.compile(r"\s*(?:\.|…){4,}\s*")
 NUMERO_MANUAL = re.compile(r"^\s*\d+(?:\.\d+)*\.?\s+")
@@ -202,6 +202,8 @@ def gerar(modelo, html, saida):
             ppr.spacing_before = ppr.spacing_after = 0
         if papel == "fecho" and anterior is not None and anterior[0] != "fecho":
             em_branco(anterior[1], 1, fim)  # linha em branco antes de "Termos em que,"
+        if papel == "corpo" and anterior is not None and anterior[0] == "lista":
+            em_branco(anterior[1], 1, fim)  # linha em branco entre a lista e o texto
         fim.addprevious(p)
         em_branco(p, EM_BRANCO_DEPOIS.get(papel, 0), fim)
         anterior = (papel, p)

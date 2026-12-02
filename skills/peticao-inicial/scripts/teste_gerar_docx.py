@@ -76,12 +76,12 @@ with tempfile.TemporaryDirectory() as d:
     m.save(modelo)
     open(html, "w", encoding="utf-8").write(
         '<p class="enderecamento">AO JUÍZO</p><p>PREÂMBULO</p><p class="em-face">em face de X</p>'
-        '<p class="local">Local</p><p class="subtotal"><b>SUBTOTAL em 1 de maio de 2027 R$ 1,00 (um real).</b></p>'
+        '<p class="local">Local</p><h2>SEÇÃO</h2><li>item</li><p>Perante</p><p class="subtotal"><b>SUBTOTAL em 1 de maio de 2027 R$ 1,00 (um real).</b></p>'
         '<p>G – valor</p><p class="fecho">Termos em que,</p><p class="fecho">Pede deferimento.</p>')
     gerar(modelo, html, saida)
     textos = [p.text for p in Document(saida).paragraphs]
-    assert textos == ["AO JUÍZO", "", "", "", "PREÂMBULO", "em face de X", "", "", "Local",
-                      "SUBTOTAL em 1 de maio de 2027 \t\t\t\t\tR$1,00 (um real).", "", "G – valor", "",
+    assert textos == ["AO JUÍZO", "", "", "", "PREÂMBULO", "em face de X", "", "", "Local", "", "SEÇÃO",
+                      "item", "", "Perante", "SUBTOTAL em 1 de maio de 2027 \t\t\t\t\tR$1,00 (um real).", "", "G – valor", "",
                       "Termos em que,", "Pede deferimento."], textos
 print("ok linhas em branco")
 

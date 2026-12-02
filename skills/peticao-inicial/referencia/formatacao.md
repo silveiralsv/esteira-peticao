@@ -24,7 +24,7 @@ O modelo tem um parágrafo de exemplo por papel. Cada bloco do HTML copia a form
 | `<h1>` | título | `R E C L A M A Ç Ã O&nbsp;&nbsp;&nbsp;T R A B A L H I S T A` (use `&nbsp;` entre as palavras). Sai com fundo azul-claro na linha inteira (sombreamento do parágrafo), não só atrás das letras |
 | `<p class="em-face">` | em face de | reclamadas, com os nomes em `<b>` |
 | `<p class="local">` | local da prestação | `<b>Local da prestação de serviços:</b> ...` |
-| `<h2>` | seção | títulos das seções. O número (1., 2., 3. ...) é automático; não escreva o número |
+| `<h2>` | seção | títulos das seções, inclusive "PLEITEIA AINDA A RECLAMANTE:" (regra da advogada: esse tópico também é numerado). O número (1., 2., 3. ...) é automático; não escreva o número |
 | `<h3>` | subseção | uma por tese dentro de "DOS FUNDAMENTOS". O número é automático; não escreva o número |
 | `<p>` | corpo | parágrafo comum, com recuo de primeira linha |
 | `<blockquote><p>` | citação | lei, súmula, jurisprudência |
@@ -47,7 +47,7 @@ O endereço, o e-mail e os telefones do escritório já estão no rodapé. Não 
 - **Fim do pedido:** o pontilhado do fim de cada pedido (antes de `EMITIR;`, `DEFERIR.`, de um valor fixo etc.) vai até o fim da linha, como a advogada corrigiu à mão; não deixe só "........". Se a palavra ou o valor do fim não cabe na linha, ele desce com o pontilhado e a linha de baixo fica cheia, como no `EXPEDIR` (111 pontos) e no PPP (105 pontos). Na rodada de ajuste, o pontilhado curto ganha os pontos que faltam como texto sugerido.
 - **Negrito:** a linha do TOTAL de cada bloco vai inteira em negrito. No fim de cada pedido, o pontilhado e o valor (ou `DECLARAR;`, `EXPEDIR;`, `DEFERIR.`) vão em negrito, para o juiz achar o valor rápido.
 - **Encerramento:** sempre centralizado, nesta ordem: "Termos em que," e "Pede deferimento." em duas linhas seguidas, sem espaço entre elas; depois "São Paulo, data e assinatura certificadas." com espaço antes e depois; depois a assinatura em negrito. O Redator escreve três `<p class="fecho">`, um por linha, e o `<p class="assinatura">`. O `gerar_docx.py` tira o espaço de um `fecho` seguido de outro `fecho`, então só o último `fecho` (local e data) fica com o espaço do modelo.
-- **Linhas em branco:** 3 entre o endereçamento e o preâmbulo, 2 entre o "em face de" e o "Local da prestação de serviços", 1 depois do SUBTOTAL e 1 antes de "Termos em que,". O `gerar_docx.py` põe essas linhas; o Redator não escreve parágrafo vazio (o script ignora).
+- **Linhas em branco:** 3 entre o endereçamento e o preâmbulo, 2 entre o "em face de" e o "Local da prestação de serviços", 1 entre o "Local da prestação de serviços" e a primeira seção, 1 entre uma lista e o parágrafo comum que vem depois dela (ex.: depois da lista dos direitos violados, antes de "Perante essa realidade"), 1 depois do SUBTOTAL e 1 antes de "Termos em que,". O `gerar_docx.py` põe essas linhas; o Redator não escreve parágrafo vazio (o script ignora).
 - **R$ junto do número** no texto corrido (ex.: o salário em DOS FATOS), no SUBTOTAL e no valor da causa (item G): `R$1.234,56`. Nas linhas de valor e nos TOTAIS fica `R$ 1.234,56`.
 - **SUBTOTAL:** o valor fica longe da data, depois de tabulações: `SUBTOTAL em <data>`, tabulações, `R$<valor> (<extenso>)`. O `gerar_docx.py` põe as tabulações.
 - **Assinatura:** três linhas, em negrito: nome do advogado; OAB; CPF.
