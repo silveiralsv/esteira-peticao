@@ -27,7 +27,7 @@ O escritório representa o trabalhador. A empresa vai puxar tudo para o lado del
 - **Seção "Verificar".** "Verificar" numa seção de tese, sem fato concreto, deixa a tese fora, sem pergunta. Se a mesma seção também tem "Pedir", a tese entra.
 - **Aposentadoria.** Possibilidade de aposentadoria (garantia pré-aposentadoria) na entrevista é só informação para a audiência. Não vira tese nem pergunta.
 - **Copiar do banco.** O Redator copia a argumentação, as citações e a estrutura do pedido, com os parágrafos do exemplo: citação que o exemplo divide em dois parágrafos (ex.: os itens 2.2 e 2.2.1 da resolução do COFEN no acúmulo de função) fica em dois. Ele nunca copia números, datas, nomes, cidades, gênero ou fatos do exemplo.
-- **Tese com um exemplo só.** O Redator usa o exemplo, e o Validador escreve uma nota: "tese nova, confira o critério". Sem nota para as teses que o escritório já confirmou: responsabilidade subsidiária e feriados laborados.
+- **Tese com um exemplo só.** O Redator usa o exemplo, e o Validador escreve uma nota: "tese nova, confira o critério". Sem nota para as teses que o escritório já confirmou: responsabilidade subsidiária, feriados laborados e indenização do art. 479 da CLT.
 - **Ordem.** Os fundamentos e os pedidos seguem a ordem da síntese. A síntese segue a ordem desta tabela, de cima para baixo, e termina sempre com "Justiça Gratuita" e "Honorários Advocatícios Sucumbenciais".
 
 ## Teses
@@ -43,6 +43,7 @@ Coluna "Cálculo": `P` = bloco do modelo de planilha; `A` = aba extra na planilh
 | Nulidade da justa causa | motivo da dispensa = justa causa | motivo alegado e versão do cliente | P/A: rescisórias como dispensa sem justa causa | sim |
 | Rescisão indireta (ou reversão do pedido de demissão) | empregado que quer sair, ou cliente que pediu demissão ("MOTIVO DA DISPENSA") com a seção "REVERSÃO DO PEDIDO DE DEMISSÃO EM RESCISÃO INDIRETA" na entrevista, mesmo com "Quais motivos" em branco (regra da advogada: com essa seção, sempre se pede a reversão) | falta grave do empregador (art. 483). Na reversão, as faltas são os outros pedidos da petição (horas extras, feriados, adicionais, acúmulo, danos morais...): não precisa de outro fato | P/A: um cálculo só, com todos os direitos da dispensa sem justa causa (`calculo.md`). Textos fixos abaixo + guias SD e FGTS | sim |
 | Verbas rescisórias | a entrevista diz expressamente que a rescisão não foi paga ou foi paga a menor | o que não foi pago (TRCT ou entrevista) | P | — |
+| Indenização do art. 479 da CLT | contrato de experiência (ou outro contrato a termo) rompido pela empresa sem justa causa antes do termo | término previsto, data da dispensa | A: 50% × salário / 30 × dias da dispensa até o término previsto. Tese confirmada pelo escritório: sem nota de tese nova. Pedido: texto fixo "Indenização do art. 479 (pedido)" | não |
 | Multa do art. 467 | a entrevista pede expressamente | verbas rescisórias incontroversas não pagas | P: 50% do total das rescisórias | não |
 | Multa do art. 477 | a entrevista pede expressamente | data do pagamento ou não pagamento | P: 1 remuneração | não |
 | Diferenças de FGTS | a entrevista diz expressamente que faltam depósitos | extrato do FGTS ou afirmação clara do cliente, com período. Sem nenhum depósito, o fundamento diz "gerando valor que deve ser apurado e recolhido", não "diferenças" (regra da advogada) | A: 8% × remuneração × meses + 40% | não |
@@ -221,9 +222,13 @@ A lista dos direitos violados sai dos pedidos da própria petição: um item par
 
 **Danos morais (pedido).** Regra da advogada: quando a petição pede só danos morais (sem doença ocupacional), o pedido é sempre este texto, com o inciso I e o valor de R$ 10.000,00. A linha do total é `<p class="total">`. Ajuste só o gênero.
 
-> **<letra>-** seja condenada a reclamada ao pagamento de indenização por danos morais, calculados de acordo com o § 1º - I - do artigo 223-G da CLT, sob pena de revelia e confissão:
+> **<letra>-** Seja condenada a reclamada ao pagamento de indenização por danos morais, calculados de acordo com o § 1º - I - do artigo 223-G da CLT, sob pena de revelia e confissão:
 >
 > **TOTAL DOS DANOS MORAIS ........ R$ 10.000,00;**
+
+**Indenização do art. 479 (pedido).** Regra da advogada: o pedido é sempre este texto, sem os dias nem o período (eles ficam no fundamento), com o pontilhado até o fim da linha. O pontilhado e o valor vão em negrito. Ajuste só o gênero.
+
+> **<letra>-** Requer seja a reclamada condenada ao pagamento da indenização prevista no artigo 479 da CLT, pelo término antecipado do contrato de experiência sem justa causa, resultando em **........ R$ <valor>;**
 
 **Danos morais e materiais (pedido).** Regra da advogada: com doença ocupacional (danos morais e materiais juntos), o pedido é sempre desta forma, com estas palavras e com estes valores. Nunca use este modelo para danos morais sozinhos. Danos morais e danos materiais valem R$ 10.000,00 cada, sempre (a advogada corrigiu um valor de R$ 30.000,00 que ela mesma tinha escrito). Um pedido com uma lista: a abertura, depois um item por linha. O pontilhado e o valor (ou `NOMEAR;`) vão em negrito. Ajuste só o gênero.
 

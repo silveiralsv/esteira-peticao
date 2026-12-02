@@ -49,7 +49,7 @@ A carteira pode ter vários contratos. Ache o contrato com o empregador da entre
 - **1ª reclamada:** razão social da entrevista ou da CTPS, com o CNPJ e o endereço do **estabelecimento** da CTPS, não os da matriz.
 - **2ª reclamada:** só se a seção "RESPONSABILIDADE SUBSIDIÁRIA" da entrevista indicar um tomador (com ou sem a palavra "Sim"). Se o tomador for ente público, busque CNPJ e endereço da sede e cite a fonte (Q6).
 - **Local da prestação:** sempre o da entrevista, que pode ser diferente do endereço da CTPS. Aqui Q4 não vale. Se a entrevista dá só o nome do lugar (ex.: um hospital), busque o endereço na internet e cite a fonte.
-- **Vara:** a do local da prestação (art. 651 da CLT). Em São Paulo capital, indique a zona (Centro, Leste, Sul, Oeste, Norte) pelo endereço e cite a fonte.
+- **Vara:** a do local da prestação (art. 651 da CLT). Em São Paulo capital, indique a zona da jurisdição das varas do TRT-2 para o endereço, não a zona geográfica da Prefeitura: endereço da zona Oeste é `ZONA CENTRAL` (regra da advogada). Busque a jurisdição no site do TRT-2 e cite a fonte.
 
 ## Passo 6. Cruzamento
 
