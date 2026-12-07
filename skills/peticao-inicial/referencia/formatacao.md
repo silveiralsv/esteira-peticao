@@ -23,7 +23,7 @@ O modelo tem um parágrafo de exemplo por papel. Cada bloco do HTML copia a form
 | `<p class="preambulo">` | preâmbulo | qualificação da procuração, com o nome em `<b>`. CTPS e PIS só entram com o número num documento (ex.: `PIS sob o nº ...`, depois do CPF); sem o número, o campo sai, sem `[PENDENTE]` (regra da advogada) |
 | `<h1>` | título | `R E C L A M A Ç Ã O&nbsp;&nbsp;&nbsp;T R A B A L H I S T A` (use `&nbsp;` entre as palavras). Sai com fundo azul-claro na linha inteira (sombreamento do parágrafo), não só atrás das letras |
 | `<p class="em-face">` | em face de | reclamadas, com os nomes em `<b>` |
-| `<p class="local">` | local da prestação | `<b>Local da prestação de serviços:</b> ...` |
+| `<p class="local">` | local da prestação | `<b>Local da prestação de serviços:</b> ...`. O tipo do logradouro vai por extenso ("Rua", não "R."), como no em face de, mesmo que a entrevista abrevie (regra da advogada) |
 | `<h2>` | seção | títulos das seções, inclusive "PLEITEIA AINDA A RECLAMANTE:" (regra da advogada: esse tópico também é numerado). O número (1., 2., 3. ...) é automático; não escreva o número |
 | `<h3>` | subseção | uma por tese dentro de "DOS FUNDAMENTOS". O número é automático; não escreva o número |
 | `<p>` | corpo | parágrafo comum, com recuo de primeira linha |

@@ -40,7 +40,7 @@ A carteira pode ter vários contratos. Ache o contrato com o empregador da entre
 ## Passo 4. Entrevista
 
 1. Leia cada seção. Para cada seção de tese do catálogo, veja se a entrevista traz o pedido: seção preenchida, "Pedir" ou fato concreto. Siga "Como o escritório decide" em `teses.md`.
-2. Seção em branco: a tese fica fora, sem pergunta, exceto insalubridade, periculosidade e reversão do pedido de demissão, que entram (`teses.md`). "Avaliar": vira pergunta.
+2. Seção em branco: a tese fica fora, sem pergunta, exceto insalubridade, periculosidade e reversão do pedido de demissão, que entram (`teses.md`). "Avaliar": vira pergunta. "Confirmar" com fato concreto não vira pergunta: a tese entra (`teses.md`).
 3. Aplique Q2 como está em `teses.md`. Se a tese principal estiver sem fato, o veredito é Bloqueado.
 4. Para os danos morais, liste os fatos com quem, quando e o quê. Não copie nomes de terceiros para o log.
 

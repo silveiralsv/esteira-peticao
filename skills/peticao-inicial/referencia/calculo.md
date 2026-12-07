@@ -8,7 +8,7 @@ Estas regras saem da petição de referência e das petições do banco de teses
 |---|---|---|
 | Admissão, saída, salário, cargo, CNPJ | CTPS | Q4: a CTPS vence a entrevista. A divergência vai para o log. |
 | Local da prestação de serviços | Entrevista | Sempre o da entrevista, mesmo quando é diferente do endereço do estabelecimento na CTPS. Aqui Q4 não vale. O endereço da reclamada (em face de) continua o da CTPS. |
-| Jornada, escala, minutos extras, frequência | Entrevista | Faixa ("15 a 20 minutos"): o maior valor. Data só com o mês: use o mês, sem pergunta. |
+| Jornada, escala, minutos extras, frequência | Entrevista | Faixa ("15 a 20 minutos"): o maior valor. Data só com o mês: use o mês, sem pergunta. Data só com o ano ("desde <ano>"): desde janeiro desse ano, sem pergunta (regra da advogada). |
 | Adicional de horas extras | Função | Enfermagem (auxiliar, técnico ou enfermeiro): 90%. Outras funções: 50%. Não precisa de CCT nem de pergunta. |
 | Adicional noturno | Planilha | 20%, fixo no modelo de cálculo. |
 | Pisos e benefícios | CCT da categoria | Q6: busque na internet (sindicato ou Mediador do MTE) e cite o endereço. Se não achar, crie uma pergunta (exceto a diferença salarial, na linha abaixo). |

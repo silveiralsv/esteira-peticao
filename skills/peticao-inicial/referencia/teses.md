@@ -25,6 +25,7 @@ O escritório representa o trabalhador. A empresa vai puxar tudo para o lado del
 - **Tese principal.** É a tese que muda a forma de saída ou o valor da causa: rescisão indireta, nulidade da justa causa, reconhecimento de vínculo e estabilidade. Se ela estiver sem fato, o veredito é Bloqueado. Nas outras teses, a petição sai sem a tese e o veredito é Apto com ressalvas.
 - **Seção "Avaliar".** Na entrevista, "Avaliar" numa seção de tese não é fato. Vira pergunta, e a petição sai sem a tese.
 - **Seção "Verificar".** "Verificar" numa seção de tese, sem fato concreto, deixa a tese fora, sem pergunta. Se a mesma seção também tem "Pedir", a tese entra.
+- **"Confirmar" com fato (regra da advogada).** "Confirmar" ou "vai confirmar" numa seção de tese que traz fato concreto (ex.: o valor e desde quando não é pago) não é "Avaliar": a tese entra com os dados da entrevista, sem pergunta. Sem fato concreto, vale como seção em branco.
 - **Aposentadoria.** Possibilidade de aposentadoria (garantia pré-aposentadoria) na entrevista é só informação para a audiência. Não vira tese nem pergunta.
 - **Copiar do banco.** O Redator copia a argumentação, as citações e a estrutura do pedido, com os parágrafos do exemplo: citação que o exemplo divide em dois parágrafos (ex.: os itens 2.2 e 2.2.1 da resolução do COFEN no acúmulo de função) fica em dois. Ele nunca copia números, datas, nomes, cidades, gênero ou fatos do exemplo.
 - **Contrato em curso (regra da advogada).** Com a pessoa ainda empregada, os fatos do contrato vão no presente, também nos textos fixos: "Labora nos feriados e não é concedida folga compensatória [...], tampouco a reclamada realiza o pagamento [...]" (feriados), "A autora mantém contato direto [...]. Porém, a reclamada não realiza o pagamento [...]" e "A reclamante desempenha suas funções [...]" (insalubridade). O resto do texto fixo não muda. A frase dos danos morais em DOS FATOS fica no passado: "Por fim, a autora sofreu danos morais na sede da reclamada, razão pela qual vem pleitear o pagamento da indenização respectiva."
@@ -47,6 +48,7 @@ Coluna "Cálculo": `P` = bloco do modelo de planilha; `A` = aba extra na planilh
 | Multa do art. 467 | a entrevista pede expressamente | verbas rescisórias incontroversas não pagas | P: 50% do total das rescisórias | não |
 | Multa do art. 477 | a entrevista pede expressamente | data do pagamento ou não pagamento | P: 1 remuneração | não |
 | Diferenças de FGTS | a entrevista diz expressamente que faltam depósitos | extrato do FGTS ou afirmação clara do cliente, com período. Sem nenhum depósito, o fundamento diz "gerando valor que deve ser apurado e recolhido", não "diferenças" (regra da advogada) | A: 8% × remuneração × meses + 40%. Pedido de uma linha só (regra da advogada): o texto do pedido termina com "resultando em:", o pontilhado e o valor em negrito, sem linhas de valor e sem TOTAL | não |
+| Vale-alimentação | a entrevista diz que o vale-alimentação não é pago | valor mensal (a média da entrevista) e desde quando. Síntese: "Vale Alimentação"; fundamento "DO VALE ALIMENTAÇÃO" com o texto do banco | A: valor mensal × meses não pagos, até a saída (com o contrato em curso, até a data de referência). Pedido de uma linha só, com o texto fixo "Vale-alimentação (pedido)" (regra da advogada) | não |
 | Responsabilidade subsidiária | seção "RESPONSABILIDADE SUBSIDIÁRIA" com um tomador indicado (com ou sem a palavra "Sim"), mesmo numa frase só | tomador. Não exige prova da falta de fiscalização nem o contrato ou convênio entre as reclamadas | sem valor (DECLARAR) | — |
 | Horas extras / invalidade do banco de horas / 12x36 | "HORAS EXTRAS" | minutos por dia ou plantão e frequência (quanto contar: `calculo.md`). Em DOS FATOS, uma frase sucinta: o tempo que excedia e a frequência, sempre com "e a reclamada não realizava o pagamento dos minutos excedentes como hora extra". O banco de horas não entra em DOS FATOS; ele fica nos fundamentos | P | todos, com DSR |
 | Intervalo intrajornada | seção "INTERVALO" com o pedido | minutos usufruídos | P: minutos suprimidos, natureza indenizatória | não |
@@ -165,6 +167,10 @@ A lista dos direitos violados sai dos pedidos da própria petição: um item par
 > 1/3 constitucional sobre as férias proporcionais ........ R$ <valor>;
 > Multa de 40% do FGTS ........ R$ <valor>;
 > **TOTAL DAS VERBAS RESCISÓRIAS ........ R$ <valor>;**
+
+**Vale-alimentação (pedido).** Regra da advogada: o pedido é sempre este texto, numa linha só, sem linhas de valor e sem TOTAL. O pontilhado vai até o fim da linha, e o pontilhado e o total vão em negrito. Ajuste só o gênero.
+
+> **<letra>-** Seja a reclamada condenada a indenizar o valor mensal do vale alimentação, R$<valor mensal> (<valor mensal por extenso>), durante todo o período de <período>, resultando em um valor de **........ R$ <total>;**
 
 **Imposto de renda e recolhimentos previdenciários.** Regra da advogada: esta seção é fixa e nunca é alterada. Copie o título e os três parágrafos palavra por palavra, em todas as petições. Ajuste só o gênero.
 

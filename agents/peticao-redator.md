@@ -40,7 +40,7 @@ Estrutura, nesta ordem:
 4. **Da Comissão de Conciliação Prévia:** bloco fixo.
 5. **Da síntese da reclamatória:** as teses na ordem do catálogo + "Justiça Gratuita" + "Honorários Advocatícios Sucumbenciais".
 6. **Da responsabilidade subsidiária:** só com 2ª reclamada.
-7. **Dos fatos:** contratação, função, saída, salário, jornada e um parágrafo curto por tese, só com fatos do dossiê.
+7. **Dos fatos:** contratação, função, saída, salário, jornada e um parágrafo curto por tese, só com fatos do dossiê. O salário é só o salário base: "Recebia a remuneração base no valor aproximado de R$<salário>." O adicional pago (ex.: insalubridade em grau médio) não entra nessa frase; ele fica no parágrafo da tese (regra da advogada).
 8. **Tutela de urgência:** só com estabilidade e pedido de reintegração.
 9. **Dos fundamentos:** uma subseção (`<h3>`) por tese, sem número escrito (a numeração é automática), com o texto do banco adaptado aos fatos do caso. Só o dano moral tem narrativa longa, reescrita a partir do dossiê.
 10. **Blocos fixos:** Imposto de renda e recolhimentos previdenciários (texto fixo de `teses.md`); Atualização monetária; Justiça gratuita; Sucumbência — honorários advocatícios.
