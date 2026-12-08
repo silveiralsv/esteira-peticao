@@ -17,7 +17,7 @@ from docx import Document
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
-from pontilhado import pontos
+from pontilhado import pontos, pontos_fim
 
 TAG_PAPEL = {"h1": "titulo", "h2": "secao", "h3": "subsecao", "li": "lista", "p": "corpo"}
 BLOCOS = set(TAG_PAPEL) | {"blockquote"}
@@ -137,6 +137,24 @@ def texto_de(p):
     return "".join(t.text or "" for t in p.iter(qn("w:t"))).strip()
 
 
+def pontilhado_do_fim(trechos):
+    """Pontos do fim do pedido até o fim da linha, contados para o texto deste pedido (formatacao.md).
+    O EXPEDIR e o PPP ficam com os pontos dos textos fixos de teses.md."""
+    for i in range(len(trechos) - 1, -1, -1):
+        texto, marcas = trechos[i]
+        achados = list(PONTILHADO.finditer(texto))
+        if not achados:
+            continue
+        m = achados[-1]
+        antes = "".join(t for t, _ in trechos[:i]) + texto[:m.start()]
+        fim = (texto[m.end():] + "".join(t for t, _ in trechos[i + 1:])).strip()
+        if not fim or "EXPEDIR" in fim or "PPP" in antes:
+            return trechos
+        novo = texto[:m.start()] + " " + pontos_fim(antes, fim) + " " + texto[m.end():]
+        return trechos[:i] + [(novo, marcas)] + trechos[i + 1:]
+    return trechos
+
+
 def gerar(modelo, html, saida):
     doc = Document(modelo)
     corpo = doc.element.body
@@ -173,6 +191,8 @@ def gerar(modelo, html, saida):
         if papel in ("secao", "subsecao"):
             t0, m0 = trechos[0]; trechos[0] = (NUMERO_MANUAL.sub("", t0, count=1), m0)
         destacar = papel == "nota"
+        if papel == "pedido":
+            trechos = pontilhado_do_fim(trechos)
         if papel in LINHA_VALOR:
             inteiro = "".join(t for t, _ in trechos)
             partes = PONTILHADO.split(inteiro)

@@ -7,6 +7,7 @@ Estas regras saem da petição de referência e das petições do banco de teses
 | Parâmetro | Fonte | Regra |
 |---|---|---|
 | Admissão, saída, salário, cargo, CNPJ | CTPS | Q4: a CTPS vence a entrevista. A divergência vai para o log. |
+| Férias gozadas | Entrevista | Se a entrevista diz quando a pessoa tirou as últimas férias, o período aquisitivo que elas cobrem está gozado, mesmo sem anotação na CTPS: falta de anotação não é divergência, e Q4 não vale aqui. Férias vencidas só entram com período aquisitivo completo que a entrevista não dá como gozado (regra da advogada). |
 | Local da prestação de serviços | Entrevista | Sempre o da entrevista, mesmo quando é diferente do endereço do estabelecimento na CTPS. Aqui Q4 não vale. O endereço da reclamada (em face de) continua o da CTPS. |
 | Jornada, escala, minutos extras, frequência | Entrevista | Faixa ("15 a 20 minutos"): o maior valor. Data só com o mês: use o mês, sem pergunta. Data só com o ano ("desde <ano>"): desde janeiro desse ano, sem pergunta (regra da advogada). |
 | Adicional de horas extras | Função | Enfermagem (auxiliar, técnico ou enfermeiro): 90%. Outras funções: 50%. Não precisa de CCT nem de pergunta. |

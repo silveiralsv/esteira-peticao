@@ -34,7 +34,7 @@ Escreva `peticao.html` no diretório de trabalho só com as marcações de `refe
 
 Estrutura, nesta ordem:
 
-1. **Endereçamento:** `AO JUÍZO DA VARA DO TRABALHO DE <cidade>/SP` com a zona, se houver (dossiê).
+1. **Endereçamento:** na capital, `AO JUÍZO DA VARA DO TRABALHO DE SÃO PAULO/SP` com a zona (dossiê); fora da capital, `AO JUÍZO DA VARA DO TRABALHO DA COMARCA DE <cidade>/SP` (`formatacao.md`).
 2. **Preâmbulo:** a qualificação exata da procuração + "por seu advogado que este subscreve, vem, respeitosamente à presença de Vossa Excelência, ajuizar".
 3. **Título** (`<h1>`), **em face de** com a(s) reclamada(s), CNPJ e endereço, e **local da prestação de serviços**.
 4. **Da Comissão de Conciliação Prévia:** bloco fixo.

@@ -90,3 +90,23 @@ from pontilhado import pontos
 assert pontos("Integração e reflexos das diferenças do acúmulo de função na multa de 40% do FGTS", "R$ 1.234,56;") == "..."
 assert len(pontos("Integração e reflexos das diferenças do acúmulo de função na multa de 40%", "R$ 1.234,56;")) > 3
 print("ok rótulo longo")
+
+# Pontilhado do fim do pedido: contado para o texto do pedido, não copiado de outro (EXPEDIR e PPP ficam).
+from pontilhado import pontos_fim
+assert 10 <= len(pontos_fim("K- a concessão do benefício da gratuidade de justiça", "DEFERIR.")) <= 22
+with tempfile.TemporaryDirectory() as d:
+    modelo, html, saida = (os.path.join(d, n) for n in ("m.docx", "p.html", "s.docx"))
+    m = Document()
+    for papel in ("corpo", "pedido"):
+        m.add_paragraph("{{%s}}" % papel)
+    m.save(modelo)
+    fixo = "." * 111
+    open(html, "w", encoding="utf-8").write(
+        '<p class="pedido"><b>K-</b> a concessão do benefício da gratuidade de justiça <b>' + "." * 105 + ' DEFERIR.</b></p>'
+        '<p class="pedido"><b>A-</b> Expedição de alvará <b>' + fixo + ' EXPEDIR;</b></p>')
+    gerar(modelo, html, saida)
+    k, a = Document(saida).paragraphs
+    assert k.text.startswith("K- a concessão") and k.text.endswith(" DEFERIR.") and 10 <= k.text.count(".") - 1 <= 22, k.text
+    assert k.runs[-1].bold and not k.runs[1].bold
+    assert fixo + " EXPEDIR;" in a.text, a.text
+print("ok fim do pedido")
